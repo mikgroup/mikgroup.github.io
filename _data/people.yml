@@ -26,64 +26,20 @@
     - type: linkedin
       url: https://www.linkedin.com/in/karthik-gopalan-39260662/
 
-- name: Izabel Wu
-  picture: /images/people/Izabel.jpeg
-  home_url: 
-  description: Izabel is a Staff Scientist at MikGroup, UC Berkeley EECS. She works on MRI phantom development and hardware design.
+- name: Alberto Lizarraga Herrera
+  picture: /images/people/Bear.jpg
+  home_url: https://www.linkedin.com/in/albertolizarragaherrera/
+  description: Alberto is a member of the staff at MikGroup, UC Berkeley. He works on 3D-printed, boundaryless MRI phantoms made from UV-curable hydrogels, in collaboration with the Arias Lab.
   rank: staff
-  current_position: Staff Scientist, MikGroup
+  current_position: Staff, MikGroup
   links:
-
-# Postdoc students 
-- name: Fan Lam
-  picture: /images/people/Lam.jpg
-  home_url: https://lam.bioengineering.illinois.edu
-  description: Fan is a visiting professor from the University of Illinois Urbana-Champaign (UIUC). He develops integrative physics-based and computational-powered approaches for multidimensional, quantitative imaging, with applications to studying biochemical/molecular basis of brain function and disease.
-  rank: postdoc
-  current_position: Visiting Scholar, UC Berkeley
-  links:
-    - type: scholar
-      url: https://scholar.google.com/citations?user=UzCv-rwAAAAJ&hl=en
     - type: linkedin
-      url: https://www.linkedin.com/in/fan-lam-7b229314/
+      url: https://www.linkedin.com/in/albertolizarragaherrera/
+
+# Postdoc students
 
 
-- name: Ekin Karasan
-  picture: /images/people/ekin.png
-  home_url: https://ekinkarasan.github.io
-  description: Ekin is a Postdoctoral Scholar at UC Berkeley EECS. Her research centers on developing novel MRI methods to study brain physiology, with a focus on non-invasive techniques that can trace venous blood flow back to its source along with developing innovative acquisition techniques and flexible hardware for MRI.
-  rank: postdoc
-  current_position: Postdoc, UC Berkeley
-  links:
-    - type: scholar
-      url: https://scholar.google.com/citations?user=6Rasfn4AAAAJ&hl=en
-    - type: linkedin
-      url: https://www.linkedin.com/in/ekin-karasan/
-
-- name: Gustavo Perez
-  picture: /images/people/gustavo.jpg
-  home_url: https://gperezs.com
-  description: Gustavo is a Postdoctoral Scholar at UC Berkeley EECS and a member of the Berkeley AI Research (BAIR) Lab working with Stella Yu and Miki Lustig. His interests lie in computer vision and machine learning focuses on finding effective ways to combine human and computational effort to facilitate accurate scientific measurement in large datasets.
-  rank: postdoc
-  coadvisor: Stella Yu
-  current_position: Postdoc, UC Berkeley
-  links:
-    - type: scholar
-      url: https://scholar.google.es/citations?hl=en&user=edsPpEwAAAAJ&view_op=list_works&sortby=pubdate 
-    - type: github
-      url: https://github.com/gperezs
-
-- name: Philippa Krahn
-  picture: /images/people/philippa.jpg
-  home_url: https://www.linkedin.com/in/philippa-krahn-627449106/
-  description: Philippa is a Postdoctoral Scholar at UC Berkeley EECS. Her research focuses on investigating motion sensing techniques for MRI and ultra-high field structural brain MRI.
-  rank: postdoc
-  coadvisor: Chunlei Liu
-  current_position: Postdoc, UC Berkeley
-  links:
-
-
-# Phd students      
+# Phd students
 - name: Alexander Chou
   picture: /images/people/alex_chou.jpg
   home_url: https://www.linkedin.com/in/alexanderchou01/
@@ -93,21 +49,6 @@
   coadvisor: Rikky Muller
   links:
 
-- name: Alfredo De Goyeneche 
-  picture: /images/people/alfredo.png
-  home_url: https://people.eecs.berkeley.edu/~asdegoyeneche/
-  description: Alfredo is a PhD candidate in the EECS at UC Berkeley and a member of the Berkeley AI Research (BAIR) Lab, co-advised by Stella Yu. He received his B.S. in electrical engineering from Pontificia Universidad Catolica de Chile in 2018. His research interests include deep learning, computer vision, robotics, reinforcement learning, medical imaging, and MRI.
-  rank: phd
-  current_position: PhD Student, UC Berkeley
-  coadvisor: Stella Yu
-  links:
-    - type: scholar
-      url: https://scholar.google.com/citations?user=76crpgsAAAAJ
-    - type: github
-      url: https://github.com/asdegoyeneche
-    - type: linkedin
-      url: https://www.linkedin.com/in/alfredo-de-goyeneche/
-      
 - name: Atakan Topcu
   picture: /images/people/AtakanGit.png
   home_url: https://attakuan.github.io/
@@ -133,7 +74,15 @@
       url: https://scholar.google.com/citations?user=HbnzaIQAAAAJ&hl=en
     - type: github
       url: https://github.com/hossein-momeni
-      
+
+- name: Izabel Wu
+  picture: /images/people/Izabel.jpeg
+  home_url:
+  description: Izabel is a PhD student in Bioengineering at UC Berkeley. She previously worked as a Staff Scientist at MikGroup on MRI phantom development and hardware design.
+  rank: phd
+  current_position: PhD Student, UC Berkeley
+  links:
+
 - name: Julian Maravilla
   picture: /images/people/julian.png
   home_url: https://www.linkedin.com/in/julian-maravilla/
@@ -164,16 +113,6 @@
   current_position: PhD Student, UC Berkeley
   links:
 
-- name: Shreya Ramachandran
-  picture: /images/people/shreya_2.jpg
-  home_url: https://www.linkedin.com/in/shreyar-456877117/
-  description: Shreya is a PhD student in the EECS department at UC Berkeley. She received her B.S. in electrical engineering at Caltech in 2019. Her research interests include signal processing, MRI acquisition and reconstruction methods.
-  rank: phd
-  current_position: PhD Student, UC Berkeley
-  links:
-    - type: scholar
-      url: https://scholar.google.com/citations?user=8mnnKqsAAAAJ&hl=en
-  
 - name: Shruthi Ravichandran
   picture: /images/people/shruthi.jpeg
   home_url: https://www.linkedin.com/in/shruthi-ravichandran-048866178/
@@ -192,45 +131,99 @@
   links:
 
 
-# MS students      
-- name: Anjo Pagdanganan
-  picture: /images/people/Anjo Pagdanganan.jpg
-  home_url: https://www.linkedin.com/in/anjo-pagdanganan/
-  description: Anjo is an MS student in the EECS at UC Berkeley.
-  current_position: MS Student, UC Berkeley
-  rank: ms
-  links:
-
-- name: Divya Ramesh
-  picture: /images/people/Divya-Ramesh.jpg
-  home_url: https://www.linkedin.com/in/divya-ramesh-/
-  description: Divya is an MS student in the EECS at UC Berkeley.
-  current_position: MS Student, UC Berkeley
-  rank: ms
-  links:
-
-      
-- name: Jack Kang
-  picture: /images/people/Jack.jpg
-  home_url: https://www.linkedin.com/in/dongwon900/
-  description: Jack is an MS student in the EECS at UC Berkeley.
-  current_position: MS Student, UC Berkeley
-  rank: ms
-  links:
-
+# MS students
 
 
 # Undergraduates
-- name: Shoumik Roychowdhury
-  picture: /images/people/Shoumik.jpeg
-  home_url: https://www.linkedin.com/in/shoumik-roychowdhury-519a471a9/
-  description: Shoumik is an undergraduate in the EECS at UC Berkeley.
+- name: Kagan Agras
+  picture: /images/people/Bear.jpg
+  home_url: https://www.alphaxiv.org/@kagan-agras
+  description: Kagan is an undergraduate in Computer Science at UC Berkeley and an undergraduate researcher at the Berkeley AI Research (BAIR) Lab.
   current_position: Undergraduate, UC Berkeley
   rank: ug
   links:
+    - type: github
+      url: https://github.com/kaganagras
 
 
 # Alumni PhDs
+- name: Alfredo De Goyeneche
+  picture: /images/people/alfredo.png
+  home_url: https://people.eecs.berkeley.edu/~asdegoyeneche/
+  description: 'PhD, EECS (Next: Voio)'
+  rank: alumnidrs
+  coadvisor: Stella Yu
+  thesis_title: 'Machine Learning and Robotics in MRI: From Image Reconstruction to In-Scanner Intervention'
+  thesis_url: https://www2.eecs.berkeley.edu/Pubs/TechRpts/2026/32332.html
+  current_position: Voio
+  links:
+    - type: scholar
+      url: https://scholar.google.com/citations?user=76crpgsAAAAJ
+    - type: github
+      url: https://github.com/asdegoyeneche
+    - type: linkedin
+      url: https://www.linkedin.com/in/alfredo-de-goyeneche/
+
+- name: Shreya Ramachandran
+  picture: /images/people/shreya_2.jpg
+  home_url: https://www.linkedin.com/in/shreyar-456877117/
+  description: 'PhD, EECS (Next: Postdoc at Stanford University)'
+  rank: alumnidrs
+  thesis_title: Near-Silent Dynamic and Contrast-Enhanced Magnetic Resonance Imaging
+  thesis_url: https://www2.eecs.berkeley.edu/Pubs/TechRpts/2026/EECS-2026-287.html
+  current_position: Postdoc, Stanford University
+  links:
+    - type: scholar
+      url: https://scholar.google.com/citations?user=8mnnKqsAAAAJ&hl=en
+
+- name: Ekin Karasan
+  picture: /images/people/ekin.png
+  home_url: https://ekinkarasan.github.io
+  description: 'PhD & Postdoc, EECS (Next: Apple)'
+  rank: alumnidrs
+  thesis_title: Venous Perfusion Source Mapping "in Reverse" with Magnetic Resonance Imaging
+  thesis_url: https://www2.eecs.berkeley.edu/Pubs/TechRpts/2024/EECS-2024-160.html
+  current_position: Apple
+  links:
+    - type: scholar
+      url: https://scholar.google.com/citations?user=6Rasfn4AAAAJ&hl=en
+    - type: linkedin
+      url: https://www.linkedin.com/in/ekin-karasan/
+
+- name: Gustavo Perez
+  picture: /images/people/gustavo.jpg
+  home_url: https://gperezs.com
+  description: 'Postdoc, EECS & BAIR'
+  rank: alumnidrs
+  coadvisor: Stella Yu
+  current_position:
+  links:
+    - type: scholar
+      url: https://scholar.google.es/citations?hl=en&user=edsPpEwAAAAJ&view_op=list_works&sortby=pubdate
+    - type: github
+      url: https://github.com/gperezs
+
+- name: Philippa Krahn
+  picture: /images/people/philippa.jpg
+  home_url: https://www.linkedin.com/in/philippa-krahn-627449106/
+  description: 'Postdoc, EECS'
+  rank: alumnidrs
+  coadvisor: Chunlei Liu
+  current_position:
+  links:
+
+- name: Fan Lam
+  picture: /images/people/Lam.jpg
+  home_url: https://lam.bioengineering.illinois.edu
+  description: 'Visiting Scholar, EECS (Faculty at University of Illinois Urbana-Champaign)'
+  rank: alumnidrs
+  current_position: Faculty, University of Illinois Urbana-Champaign
+  links:
+    - type: scholar
+      url: https://scholar.google.com/citations?user=UzCv-rwAAAAJ&hl=en
+    - type: linkedin
+      url: https://www.linkedin.com/in/fan-lam-7b229314/
+
 - name: Biqi Rebekah Zhao
   picture: /images/people/Rebekah.jpg
   description: 'PhD, EECS (Next: Posdoc at Brown University)'
@@ -380,6 +373,38 @@
 
 
 # Other alumni
+- name: Anjo Pagdanganan
+  picture: /images/people/Anjo Pagdanganan.jpg
+  home_url: https://www.linkedin.com/in/anjo-pagdanganan/
+  description: 'MS, EECS'
+  current_position:
+  rank: alumni
+  links:
+
+- name: Divya Ramesh
+  picture: /images/people/Divya-Ramesh.jpg
+  home_url: https://www.linkedin.com/in/divya-ramesh-/
+  description: 'MS, EECS'
+  current_position:
+  rank: alumni
+  links:
+
+- name: Jack Kang
+  picture: /images/people/Jack.jpg
+  home_url: https://www.linkedin.com/in/dongwon900/
+  description: 'MS, EECS'
+  current_position:
+  rank: alumni
+  links:
+
+- name: Shoumik Roychowdhury
+  picture: /images/people/Shoumik.jpeg
+  home_url: https://www.linkedin.com/in/shoumik-roychowdhury-519a471a9/
+  description: 'BS, EECS'
+  current_position:
+  rank: alumni
+  links:
+
 #- name: Abigail Falk
 #  description: 
 #  rank: alumni

@@ -53,6 +53,53 @@
 #       month=oct
 # }'
 
+- title: 'Arc-ZTE: Continuously-Slewed Zero-TE Imaging With Incoherent Temporal Sampling for Near-Silent Dynamic MRI'
+  authors: Shreya Ramachandran, Tobias C. Wood, Gavin Zhang, Ali B. Syed, Shreyas S. Vasanawala, Michael Lustig
+  venue: Magnetic Resonance in Medicine, 2026
+  picture: /images/publications/arc_zte.png
+  projects:
+    - Quiet MRI
+  links:
+    - type: html
+      display: HTML
+      url: https://onlinelibrary.wiley.com/doi/full/10.1002/mrm.70477
+    - type: code
+      display: Code
+      url: https://github.com/mikgroup/arc_zte
+  bibtex: '@article{Ramachandran2026ArcZTE,
+    title = {Arc-ZTE: Continuously-Slewed Zero-TE Imaging With Incoherent Temporal Sampling for Near-Silent Dynamic MRI},
+    author = {Ramachandran, Shreya and Wood, Tobias C. and Zhang, Gavin and Syed, Ali B. and Vasanawala, Shreyas S. and Lustig, Michael},
+    journal = {Magnetic Resonance in Medicine},
+    volume = {96},
+    number = {4},
+    pages = {1726--1740},
+    year = {2026},
+    doi = {10.1002/mrm.70477},
+    url = {https://onlinelibrary.wiley.com/doi/full/10.1002/mrm.70477}}'
+
+- title: 'MRDust: Wireless Implant Data Uplink & Localization via Magnetic Resonance Image Modulation'
+  authors: Biqi Rebekah Zhao, Alexander Chou, Robert Peltekov, Elad Alon, Chunlei Liu, Rikky Muller, Michael Lustig
+  venue: IEEE Transactions on Biomedical Circuits and Systems, 2026
+  picture: /images/research/MRDust_1.png
+  projects:
+    - MRDust
+  links:
+    - type: html
+      display: HTML
+      url: https://ieeexplore.ieee.org/document/11124521
+    - type: arxiv
+      display: arXiv
+      url: https://arxiv.org/abs/2506.00143
+  bibtex: '@article{Zhao2026MRDust,
+    title = {MRDust: Wireless Implant Data Uplink \& Localization via Magnetic Resonance Image Modulation},
+    author = {Zhao, Biqi Rebekah and Chou, Alexander and Peltekov, Robert and Alon, Elad and Liu, Chunlei and Muller, Rikky and Lustig, Michael},
+    journal = {IEEE Transactions on Biomedical Circuits and Systems},
+    volume = {20},
+    number = {2},
+    pages = {230--241},
+    year = {2026},
+    doi = {10.1109/TBCAS.2025.3598682}}'
+
 - title: 'MR perfusion source mapping depicts venous territories and reveals perfusion modulation during neural activation'
   authors: Ekin Karasan, Jingjia Chen, Julian Adolfo Maravilla, Zhiyong Zhang, Chunlei Liu, Michael Lustig
   venue: Nature Communications, 2025
