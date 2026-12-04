@@ -136,14 +136,16 @@
 
 # Undergraduates
 - name: Kagan Agras
-  picture: /images/people/Bear.jpg
-  home_url: https://www.alphaxiv.org/@kagan-agras
+  picture: /images/people/kagan_agras.jpg
+  home_url: https://www.linkedin.com/in/kaganagras
   description: Kagan is an undergraduate in Computer Science at UC Berkeley and an undergraduate researcher at the Berkeley AI Research (BAIR) Lab.
   current_position: Undergraduate, UC Berkeley
   rank: ug
   links:
     - type: github
       url: https://github.com/kaganagras
+    - type: linkedin
+      url: https://www.linkedin.com/in/kaganagras
 
 
 # Alumni PhDs
